@@ -18,6 +18,8 @@ This page contains useful and interesting links aimed at contributors for the Vu
 ## Talks
 
 * [The main thread is overworked & underpaid (Chrome Dev Summit 2019)](https://www.youtube.com/watch?v=7Rrv9qFMWNM)  
-  A nice talk about how to approach multi-threaded JS applications and what should live on each thread
+  A talk about how to approach multi-threaded JS applications and what should live on each thread
 * [Webkit in your living room](https://www.youtube.com/watch?v=xuMWhto62Eo)  
   A talk about performance on low-power devices by Matt Seeley, ex-Netflix UI Engineer, currently at Plex
+* [Netflix Javascript Talks](https://www.youtube.com/playlist?list=PLfXiENmg6yyU5kEHyo1kYkq7HEzBOoiTT)  
+  A series of talks from Netflix employees about various subjects directly related to the use of Javascript at Netflix
