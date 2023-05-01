@@ -15,6 +15,8 @@ If **you're not** running Jellyfin Vue in our official Docker container (regardl
 | `defaultServerURLs` 	| Array                      	| `[]`              	| `['demo.jellyfin.org', '192.168.0.5:8096']` 	|
 | `routerMode`        	| String: `hash` \| `router` 	| `hash`            	| `"hash"`                                     	|
 
+The default value of `hash` for the Vue Router provides a sane default for all the environments, as it doesn't require any additional configuration.
+
 ### Docker-based setups
 
 Configuration is performed by using environment variables. Under the hood, those environment variables are going to be written into ``config.json``
@@ -24,3 +26,5 @@ in a way the frontend can understand, as explained in the section above
 |--------------------------	|:---------------------------------------:	|-------------------------------------	|
 | `DEFAULT_SERVERS`        	| Comma separated string with server urls 	| `demo.jellyfin.org,192.168.0.5:8096` 	|
 | `HISTORY_ROUTER_MODE`    	| Either `0` (hash) or `1` (history)      	| `1`                                  	|
+
+By default, the webserver inside the Docker image is preconfigured to work with history mode. Hence, **history mode is enabled by default**.
