@@ -4,7 +4,9 @@ Besides the settings that can be configured through the client itself (by clicki
 
 * Default servers: Jellyfin servers that will be always available through the server selection menu. Before setting this value, test
 if the server URL is accesible and valid for Jellyfin Vue by adding the server manually.
-* Router mode: Whether to use the hash or history mode. Hash adds a shebang (#) to the URL routes, while history does not. **History requires [additional configuration](https://router.vuejs.org/guide/essentials/history-mode.html#nginx) in the web server**.  More information at [Vue Router docs](https://router.vuejs.org/guide/essentials/history-mode.html)
+* Router mode: Whether to use the hash or history mode. Hash adds a shebang (#) to the URL routes, while history does not. More information at [Vue Router's docs](https://router.vuejs.org/guide/essentials/history-mode.html).
+
+    ⚠️History mode requires additional configuration in your webserver, specially if you're serving it in a subpath like `https://domain.tld/vue`. See [this](https://router.vuejs.org/guide/essentials/history-mode.html#nginx) as an starting point.
 
 ### Non Docker-based setups
 
