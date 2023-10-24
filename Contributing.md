@@ -61,13 +61,19 @@ This repo has 2 components:
    cd jellyfin-vue
    ```
 
-2. Install the build dependencies in the project directory:
+2. Move to the `frontend` directory:
 
    ```bash
-   npm install
+   cd frontend
    ```
 
-3. Run development build:
+3. Install the build dependencies in the project directory:
+
+   ```bash
+   npm ci
+   ```
+
+4. Run development build:
 
    ```bash
    npm start
@@ -107,14 +113,27 @@ npm run prod
 
 #### Initial setup
 
-- Tauri is built with [Rust](https://www.rust-lang.org/). You need to install [Tauri Prerequisites](https://tauri.app/v1/guides/getting-started/prerequisites).
-- Install additional Tauri deps with `npm install -w tauri`
-- Create Tauri icons with `npm run tauri:icon -w tauri`
+1. Tauri is built with [Rust](https://www.rust-lang.org/). You need to install [Tauri Prerequisites](https://tauri.app/v1/guides/getting-started/prerequisites).
+2. Change to the `tauri` directory:
+
+   ```bash
+   cd tauri
+   ```
+3. Install JavaScript dependencies:
+
+   ```bash
+   npm ci
+   ```
+4. Run development build:
+
+   ```bash
+   npm run tauri:icon
+   npm run tauri:dev
+   ```
 
 #### Building
 
-* For development: `npm run tauri:dev -w tauri`
-* For production purposes: `npm run tauri:build -w tauri`
+* For production purposes: `npm run tauri:build`
 
 ## Directory structure
 
@@ -125,4 +144,4 @@ npm run prod
    * ``src`` - Source code of the frontend
    * ``types`` - Global TypeScript types used throughout the client.
    
-* ``tauri`` - Tauri-related source files
+* ``packaging/tauri`` - Tauri-related source files
