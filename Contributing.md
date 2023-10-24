@@ -124,16 +124,7 @@ npm run prod
    ```bash
    npm ci
    ```
-4. Run development build:
-
-   ```bash
-   npm run tauri:icon
-   npm run tauri:dev
-   ```
-
-#### Building
-
-* For production purposes: `npm run tauri:build`
+At this point, you can use the same commands you already used in `frontend` for running the development and production build!
 
 ## Directory structure
 
