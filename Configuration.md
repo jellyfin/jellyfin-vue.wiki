@@ -15,7 +15,7 @@ If **you're not** running Jellyfin Vue in our official Docker container (regardl
 | **Property**        	|          **Type**          	| **Default value** 	| **Example**                                 	|
 |---------------------	|:--------------------------:	|-------------------	|---------------------------------------------	|
 | `defaultServerURLs` 	| Array                      	| `[]`              	| `['demo.jellyfin.org', '192.168.0.5:8096']` 	|
-| `routerMode`        	| String: `hash` \| `router` 	| `hash`            	| `"hash"`                                     	|
+| `routerMode`        	| String: `hash` \| `history` 	| `hash`            	| `"hash"`                                     	|
 
 The default value of `hash` for the Vue Router provides a sane default for all the environments, as it doesn't require any additional configuration.
 
