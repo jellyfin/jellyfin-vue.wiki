@@ -48,8 +48,8 @@ This repo has 2 components:
 
 ### Global prerequisites
 
-- Install [Node.js LTS](https://nodejs.org/en/download) `>=18.12.0 <19.0.0`
-- npm `>=8.19.2` (included in Node.js)
+- Install [Node.js LTS](https://nodejs.org/en/download) `>=20.8.1 <21.0.0`
+- npm `>=10.1.0` (included in Node.js)
 - Jellyfin Server `>=10.7.0`
 
 ### Frontend
