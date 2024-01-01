@@ -14,6 +14,8 @@ We welcome all contributions and pull requests!
 
 Head over [our translation platform](https://translate.jellyfin.org/projects/jellyfin-vue/jellyfin-vue/)
 
+If your language is not listed there, please take a look at [this thread](https://github.com/jellyfin/jellyfin-vue/discussions/2184).
+
 ### Code 🧮
 
 * We follow the **[fork and PR](https://docs.github.com/en/get-started/quickstart/contributing-to-projects)** paradigm, as in [all Jellyfin's projects](https://jellyfin.org/docs/general/contributing#developing-code).
