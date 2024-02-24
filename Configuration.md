@@ -35,7 +35,7 @@ in a way the frontend can understand, as explained in the section above
 | **Environment variable** 	|             **Description**             	| **Example**                         	|
 |--------------------------	|:---------------------------------------:	|-------------------------------------	|
 | `DEFAULT_SERVERS`        	| Comma separated string with server urls 	| `demo.jellyfin.org,192.168.0.5:8096` 	|
-| `ALLOW_SERVER_SELECTION`    	| Either `0` (false) or `1` (true)      	| `1`                                  	|
+| `DISABLE_SERVER_SELECTION`    | Either `0` (false) or `1` (true)      	| `1`                                  	|
 | `HISTORY_ROUTER_MODE`    	| Either `0` (hash) or `1` (history)      	| `1`                                  	|
 
 By default, the webserver inside the Docker image is preconfigured to work with history mode. Hence, **history mode is enabled by default**.
