@@ -18,7 +18,7 @@ think it's important to have somewhere, but **it's in no way endorsed or support
 > :heavy_exclamation_mark: **Caution:** 
 >
 >Be aware that some clients, like Android (not TV) and Jellyfin Media Player expects that your Jellyfin server
-has Jellyfin Web served alongisde its API, so they will stop working if you go ahead.
+has Jellyfin Web served alongside its API, so they will stop working if you go ahead.
 
 Read first the ["using your own webserver"](https://jellyfin.org/docs/general/clients/jellyfin-vue#using-your-own-webserver) section of the main documentation. In this case, Jellyfin Server
 is the webserver and we must point Jellyfin Vue's assets to it. 
