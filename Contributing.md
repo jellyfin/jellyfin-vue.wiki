@@ -130,11 +130,17 @@ At this point, you can use the same commands you already used in `frontend` for 
 
 ## Directory structure
 
-* ``frontend``
-   * ``locales`` - Locale resources. See [translations](#translations-) instead.
-   * ``public`` - Here are assets that are deployed alongside the built client. Here you can also locate the ``config.json`` file that will be deployed to your client. See [Configuration](https://github.com/jellyfin/jellyfin-vue/wiki/Configuration#non-docker-based-setups) for more information.
-   * ``scripts`` - Build-time scripts
-   * ``src`` - Source code of the frontend
-   * ``types`` - Global TypeScript types used throughout the client.
+## Directory structure
+
+This repository is a pnpm monorpeo with multiple packages:
+
+* `packages`
+   * `frontend` - The Vue-based web client (single-page application). Contains the app source, public assets, Vite build config, Storybook stories and typings; primary user-facing application.
+   * `configs` - Shared configuration presets and utilities (TypeScript, ESLint, UnoCSS, Storybook) consumed by other packages to keep defaults consistent across the monorepo.
+   * `i18n` - Localization tools and language string bundles (JSON files) used by the frontend and components; includes helpers for build-time integration.
+   * `shared` - Shared utilities across multiple packages.
+   * `ui-toolkit` - Our in-house UI component library: Reusable components, design tokens and composition utilities; includes Storybook for component development.
+   * `tauri-runtime` - Runtime glue and integrations specific to Tauri desktop builds (window helpers, fullscreen handling, etc.).
+   * `vite-plugins` - Custom Vite/Rollup plugins and build helpers used by the repo's build pipeline.
    
-* ``packaging/tauri`` - Tauri-related source files
+* `packaging/tauri` - Tauri-related source files
