@@ -50,8 +50,8 @@ This repo has 2 components:
 
 ### Global prerequisites
 
-- Install [Node.js LTS](https://nodejs.org/en/download) `>=22.11.0 <23.0.0`
-- npm `>=10.9.0` (included in Node.js)
+- Install [Node.js LTS](https://nodejs.org/en/download) `>=24.11.0 <25.0.0`
+- corepack `>=0.34.6` (included in Node.js)
 - Jellyfin Server `>=10.7.0`
 
 ### Frontend
@@ -66,19 +66,19 @@ This repo has 2 components:
 2. Move to the `frontend` directory:
 
    ```bash
-   cd frontend
+   cd packages/frontend
    ```
 
 3. Install the build dependencies in the project directory:
 
    ```bash
-   npm ci
+   corepack pnpm i --frozen-lockfile
    ```
 
 4. Run development build:
 
    ```bash
-   npm start
+   corepack pnpm start
    ```
 
    The client will be available at <http://127.0.0.1:3000> by default.
@@ -88,7 +88,7 @@ This repo has 2 components:
 When you're ready to deploy the client, you must build it for production specifically:
 
 ```bash
-npm run build
+corepack pnpm build
 ```
 
 Build output will be available under the `frontend/src/dist` folder.
@@ -100,13 +100,13 @@ Build output will be available under the `frontend/src/dist` folder.
 After building the client, you can serve it directly:
 
 ```bash
-npm run serve
+corepack pnpm serve
 ```
 
 There's also a shortcut for building the production version of the client and serving it afterwards:
 
 ```bash
-npm run prod
+corepack pnpm prod
 ```
 
 ⚠️ _Although the build of the client is production-ready, the internal HTTP server should never be exposed directly to the internet and a proper webserver like Nginx should always be used instead._
@@ -124,7 +124,7 @@ npm run prod
 3. Install JavaScript dependencies:
 
    ```bash
-   npm ci
+   corepack pnpm i --frozen-lockfile
    ```
 At this point, you can use the same commands you already used in `frontend` for running the development and production build!
 
